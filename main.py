@@ -53,7 +53,7 @@ def keep_alive():
 # --- Configuration FROM .env FILE ---
 # --- CONFIGURATION (NORMAL / NO ENV) ---
 
-TOKEN = os.getenv("BOT_TOKEN", "9203092845:AAFn6FetqpbWMtL6EVx3cYOvNPV9WbxQ6oc").strip()  # Set BOT_TOKEN in hosting environment / .env
+TOKEN = os.getenv("BOT_TOKEN", "9276274635:AAFJbebSPW02b7ppAphew78JoDLnExvjFJM").strip()  # Set BOT_TOKEN in hosting environment / .env
 if not TOKEN:
     raise RuntimeError("BOT_TOKEN is missing. Add your NEW Telegram bot token to the hosting environment.")
 OWNER_ID = 8388115033                            # OWNER USER ID
